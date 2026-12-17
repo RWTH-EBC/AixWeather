@@ -10,6 +10,7 @@ readme_path = Path(__file__).parent.joinpath("README.md")
 long_description = readme_path.read_text()
 
 INSTALL_REQUIRES = [
+    "requests~=2.28",
     "unidecode~=1.3.7",
     "pvlib~=0.10.2",
     "matplotlib~=3.8.1",
@@ -21,9 +22,11 @@ EXTRAS_REQUIRE = {
         "geopy~=2.4.0",
         "shapely~=2.0.3"
     ],
-    "DWD_forecast": ["wetterdienst>=0.65.0,<=0.72.0"],
+    "DWD_forecast": ["wetterdienst>=0.65.0,<=0.72.0",
+                     "marshmallow<4.0"],
     "full": [
         "wetterdienst>=0.65.0,<=0.72.0",
+        "marshmallow<4.0",
         "geopandas~=0.14.0",
         "geopy~=2.4.0",
         "shapely~=2.0.3",
